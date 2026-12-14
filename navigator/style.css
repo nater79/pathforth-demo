@@ -59,3 +59,17 @@ a{color:#125c42}footer button{color:white}#help{box-shadow:0 0 0 3px white,0 4px
 }
 @media print{.noprint,button,#help{display:none!important}.match,.record{break-inside:avoid}.pay div{margin:4px}.pay small{margin-left:5px}}
 [hidden]{display:none!important}
+#phase table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:15px}
+#phase th,#phase td{text-align:left;vertical-align:top;padding:12px 5px;border-bottom:1px solid #bbcfca}
+#phase th:first-child{width:49%}#phase caption{text-align:left;font-weight:700;margin:16px 0}
+#phase table a{display:inline-block;min-height:30px}
+@media(max-width:540px){#phase table{font-size:13px}#phase th,#phase td{padding:10px 3px}#phase th:first-child{width:41%}}
+#reply button,#phase details button{margin:6px 0}#phase details button{margin-right:5px}
+#phase code{overflow-wrap:anywhere}#phase input{max-width:100%}
+button:disabled{opacity:.65}
+@media screen and (max-width:600px){
+ #help{min-height:42px;font-size:14px;bottom:7px}
+ #screen .choices .choice:last-child:nth-child(odd){flex-grow:0}
+ .complete input{flex-shrink:0}
+}
+@media print{#seeker[hidden],#phase[hidden]{display:none!important}#screen .choices{break-inside:avoid}}

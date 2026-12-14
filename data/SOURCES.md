@@ -16,11 +16,11 @@ Notes:
 - Two occupations (EMTs 29-2042, Teaching Assistants 25-9045) returned no parsable O*NET skills, so none are shown.
 - Growth is national (BLS does not publish MSA projections).
 
-## 2. Pathforth demo rules (labeled "Pathforth demo rule")
+## 2. Pathforth demo rules (illustrative)
 
 - **Demand level** (High / Medium / Lower): points from Charlotte employment (10,000+ = 2, 3,000+ = 1) plus national growth (8%+ = 2, 3%+ = 1). 3+ points = High, 2 = Medium, else Lower. This is a transparent demo rule, not an official forecast.
 - **Training path** wording is mapped from the BLS typical entry education and on-the-job training category (apprenticeship, postsecondary nondegree award, associate, bachelor's, or on-the-job).
-- "Ready now" means the person's stated education meets the BLS typical entry education.
+- "Ready now" compares education to typical entry education. The first-job option also screens for related experience. Missing education uses rank zero. Where a previous occupation is selected, the count of shared O*NET skills is the primary sort within each group, followed by the rules score and hourly pay. No credential or eligibility is inferred.
 
 
 ## Providers

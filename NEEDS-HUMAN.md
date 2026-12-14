@@ -5,7 +5,9 @@ Confirm with provider. These pages did not load on 2026-12-14. Check or replace 
 - Novant Health https://jobs.novanthealth.org/charlotte-region/jobs
 - Confirm source data and reuse terms, access controls, partner stewardship and escalation procedures with Charlotte Works and CELC.
 - Confirm availability through late February 2027. This branch does not change the live site or configure monitoring.
-- Full browser QA needs a working checkout. No WCAG certification or delivery guarantee.
+- Obtain fluent Spanish review and manual assistive technology and print review. Automated checks do not certify WCAG compliance.
+- AI is disabled. Before any connection, approve model, retention and training terms, costs and consent rules, including minors. No account or secret is required to evaluate this branch.
+- Confirm the proposed code handover, BLS and O*NET terms and any required attribution with the proposal team. Replace fictional partner records only with approved data.
 
 ## Browser retest
 The isolated browser could not reach external sites. Retest all sources in a regular browser. Checked dates reflect the separate source review.
