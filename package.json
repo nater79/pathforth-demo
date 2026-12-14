@@ -1,0 +1,10 @@
+{
+  "name": "pathforth-demo",
+  "private": true,
+  "type": "module",
+  "description": "Pathforth working demo (static). No build step.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node tests/adapter.test.mjs"
+  }
+}

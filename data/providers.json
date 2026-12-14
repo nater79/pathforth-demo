@@ -1,0 +1,605 @@
+{
+ "_label": "SYNTHETIC demo data. Every provider, program, eligibility rule and contact below is made up for the demo and labeled 'Synthetic sample'. Not real organizations or partners. Phone numbers use the reserved 555-01xx range.",
+ "providers": [
+  {
+   "id": "pr-coach-1",
+   "name": "Sample Career Center (Uptown)",
+   "category": "coaching",
+   "whatTheyDo": "Free one-on-one career coaching, resume help and help applying for training funds.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day",
+    "evenings"
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0101",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "wioa"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-coach-2",
+   "name": "Sample Neighborhood Job Hub (East)",
+   "category": "coaching",
+   "whatTheyDo": "Drop-in job search help, computer lab and mock interviews.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day",
+    "weekends"
+   ],
+   "languages": [
+    "en"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0102",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-train-1",
+   "name": "Sample Community College: Continuing Education",
+   "category": "training",
+   "whatTheyDo": "Short-term certificate classes in healthcare, skilled trades, IT and logistics.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day",
+    "evenings",
+    "weekends"
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0103",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "healthcare",
+    "trades",
+    "tech",
+    "logistics",
+    "manufacturing",
+    "office"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-train-2",
+   "name": "Sample Healthcare Training Academy",
+   "category": "training",
+   "whatTheyDo": "Nurse aide, medical assistant and pharmacy tech prep classes (sample).",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "evenings",
+    "weekends"
+   ],
+   "languages": [
+    "en"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0104",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "healthcare"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-train-3",
+   "name": "Sample Trades Pre-Apprenticeship Program",
+   "category": "training",
+   "whatTheyDo": "Hands-on pre-apprenticeship that connects graduates to paid apprenticeships.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day"
+   ],
+   "languages": [
+    "en"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0105",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "trades",
+    "manufacturing"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-train-4",
+   "name": "Sample Digital Skills Lab",
+   "category": "training",
+   "whatTheyDo": "Free basic computer, email and online job application classes.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day",
+    "evenings"
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0106",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "digital",
+    "tech",
+    "office"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-train-5",
+   "name": "Sample CDL and Logistics Training",
+   "category": "training",
+   "whatTheyDo": "Commercial driver and forklift certification prep (sample).",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day",
+    "weekends"
+   ],
+   "languages": [
+    "en"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0107",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "logistics"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-child-1",
+   "name": "Sample Childcare Resource Line",
+   "category": "childcare",
+   "whatTheyDo": "Helps families find licensed childcare and apply for childcare help.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day",
+    "evenings"
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0108",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "under5",
+    "school"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-child-2",
+   "name": "Sample After-School and Evening Care Network",
+   "category": "childcare",
+   "whatTheyDo": "After-school and evening care for school-age children while parents train or work.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "evenings",
+    "weekends"
+   ],
+   "languages": [
+    "en"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0109",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "school"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-trans-1",
+   "name": "Sample Transit Pass Assistance",
+   "category": "transportation",
+   "whatTheyDo": "Reduced-cost bus and light rail passes for people in training or starting a job.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day"
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0110",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "transit"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-trans-2",
+   "name": "Sample Car Repair and Ride Help Fund",
+   "category": "transportation",
+   "whatTheyDo": "Small grants for car repairs and rides to work during the first weeks of a new job.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day"
+   ],
+   "languages": [
+    "en"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0111",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "car"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-house-1",
+   "name": "Sample Rent and Eviction Help Desk",
+   "category": "housing",
+   "whatTheyDo": "Emergency rent help and referrals to free legal help if you may lose your home.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day"
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0112",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "rent"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-house-2",
+   "name": "Sample Emergency Shelter Line",
+   "category": "housing",
+   "whatTheyDo": "Same-day help finding a safe place to stay tonight.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day",
+    "evenings",
+    "weekends"
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "eligibility": "Anyone without a safe place to stay (sample rule)",
+   "ages": "All ages",
+   "contact": {
+    "phone": "(555) 010-0113",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "shelter"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-util-1",
+   "name": "Sample Utility Bill Assistance Program",
+   "category": "utility",
+   "whatTheyDo": "Help with past-due power, water and gas bills, including shutoff notices.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day"
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0114",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "utility"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-lang-1",
+   "name": "Sample English Classes for Adults",
+   "category": "language",
+   "whatTheyDo": "Free English classes (ESL) with day and evening options, plus help with job words.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day",
+    "evenings"
+   ],
+   "languages": [
+    "en",
+    "es",
+    "other"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0115",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "esl"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-access-1",
+   "name": "Sample Disability Employment Services",
+   "category": "accessibility",
+   "whatTheyDo": "Job coaching and workplace accommodations for people with disabilities.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day"
+   ],
+   "languages": [
+    "en"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0116",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair",
+    "asl",
+    "large-print"
+   ],
+   "tags": [
+    "disability"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-youth-1",
+   "name": "Sample Young Adult Career Program",
+   "category": "youth",
+   "whatTheyDo": "Paid work experience, GED help and career coaching for ages 16 to 24.",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day",
+    "evenings"
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "eligibility": "Ages 16 to 24 (sample rule)",
+   "ages": "16-24",
+   "contact": {
+    "phone": "(555) 010-0117",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [
+    "youth"
+   ],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-jobs-1",
+   "name": "Sample Employer Hiring Events Calendar",
+   "category": "jobs",
+   "whatTheyDo": "Monthly hiring events with local employers (sample listings only).",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day",
+    "evenings"
+   ],
+   "languages": [
+    "en"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0118",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  },
+  {
+   "id": "pr-jobs-2",
+   "name": "Sample Second-Chance Hiring Partners List",
+   "category": "jobs",
+   "whatTheyDo": "Employers open to hiring people with past records (sample).",
+   "area": "Charlotte-Mecklenburg (sample)",
+   "cost": "Free (sample)",
+   "schedule": [
+    "weekday_day"
+   ],
+   "languages": [
+    "en"
+   ],
+   "eligibility": "Open to adults in the area (sample rule)",
+   "ages": "18+",
+   "contact": {
+    "phone": "(555) 010-0119",
+    "note": "Sample contact. Not a real number."
+   },
+   "accessibility": [
+    "wheelchair"
+   ],
+   "tags": [],
+   "synthetic": true,
+   "source": "Synthetic demo record (not a real organization)",
+   "asOf": "2026-12-14",
+   "verifiedOn": null
+  }
+ ]
+}

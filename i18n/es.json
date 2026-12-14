@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "lang": "es",
+  "status": "DRAFT translation stub. Not reviewed. Missing keys fall back to English."
+ },
+ "app": {
+  "tagline": "Con la tecnología de Navexia"
+ },
+ "nav": {
+  "talk": "Hablar con una persona",
+  "startOver": "Empezar de nuevo"
+ },
+ "common": {
+  "back": "Atrás",
+  "next": "Siguiente",
+  "skip": "Omitir"
+ },
+ "landing": {
+  "title": "Encuentre su próximo paso hacia un buen empleo",
+  "seekerCta": "Empezar como persona que busca empleo"
+ },
+ "q": {
+  "goal": {
+   "title": "¿Qué es lo que más quiere ahora mismo?"
+  }
+ }
+}

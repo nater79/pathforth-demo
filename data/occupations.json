@@ -1,0 +1,2052 @@
+{
+ "_label": "Public figures (BLS, O*NET) with source and as-of date for each field. Training-path wording and demand level are Pathforth rules, labeled as such. Demo data only.",
+ "area": "Charlotte-Concord-Gastonia, NC-SC MSA",
+ "occupations": [
+  {
+   "soc": "31-1131",
+   "onetCode": "31-1131.00",
+   "onetTitle": "Nursing Assistants",
+   "title": "Nursing Assistants",
+   "field": "healthcare",
+   "tags": [
+    "caring",
+    "people"
+   ],
+   "charlotte": {
+    "employment": 13580,
+    "medianHourly": 18.96,
+    "medianAnnual": 39430.0,
+    "hourly25th": 18.02,
+    "hourly75th": 22.24,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 2.6,
+    "annualOpenings": 196200,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Postsecondary nondegree award",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "None",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Monitoring",
+    "Critical Thinking",
+    "Service Orientation",
+    "Social Perceptiveness",
+    "Coordination"
+   ],
+   "trainingPath": {
+    "type": "certificate",
+    "label": "Short-term certificate or license program",
+    "typicalLength": "Weeks to about a year",
+    "steps": [
+     "Compare approved training programs (community college or training provider)",
+     "Ask a career coach whether you may qualify for training funds (for example WIOA)",
+     "Finish the program and any required state exam or license"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "31-9092",
+   "onetCode": "31-9092.00",
+   "onetTitle": "Medical Assistants",
+   "title": "Medical Assistants",
+   "field": "healthcare",
+   "tags": [
+    "caring",
+    "office",
+    "people"
+   ],
+   "charlotte": {
+    "employment": 6060,
+    "medianHourly": 22.36,
+    "medianAnnual": 46520.0,
+    "hourly25th": 19.13,
+    "hourly75th": 23.56,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 12.9,
+    "annualOpenings": 109700,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Postsecondary nondegree award",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "None",
+   "demandLevel": "High",
+   "keySkills": [
+    "Active Listening",
+    "Speaking",
+    "Reading Comprehension",
+    "Social Perceptiveness",
+    "Coordination",
+    "Service Orientation"
+   ],
+   "trainingPath": {
+    "type": "certificate",
+    "label": "Short-term certificate or license program",
+    "typicalLength": "Weeks to about a year",
+    "steps": [
+     "Compare approved training programs (community college or training provider)",
+     "Ask a career coach whether you may qualify for training funds (for example WIOA)",
+     "Finish the program and any required state exam or license"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "29-2052",
+   "onetCode": "29-2052.00",
+   "onetTitle": "Pharmacy Technicians",
+   "title": "Pharmacy Technicians",
+   "field": "healthcare",
+   "tags": [
+    "detail",
+    "customer",
+    "computers"
+   ],
+   "charlotte": {
+    "employment": 3970,
+    "medianHourly": 22.22,
+    "medianAnnual": 46220.0,
+    "hourly25th": 18.17,
+    "hourly75th": 23.67,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 6.4,
+    "annualOpenings": 44700,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Moderate-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Reading Comprehension",
+    "Speaking",
+    "Complex Problem Solving",
+    "Judgment and Decision Making",
+    "Service Orientation"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "29-2061",
+   "onetCode": "29-2061.00",
+   "onetTitle": "Licensed Practical and Licensed Vocational Nurses",
+   "title": "Licensed Practical and Licensed Vocational Nurses",
+   "field": "healthcare",
+   "tags": [
+    "caring",
+    "people",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 3890,
+    "medianHourly": 31.32,
+    "medianAnnual": 65140.0,
+    "hourly25th": 29.49,
+    "hourly75th": 35.26,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 3.0,
+    "annualOpenings": 51800,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Postsecondary nondegree award",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "None",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Monitoring",
+    "Speaking",
+    "Service Orientation",
+    "Coordination",
+    "Social Perceptiveness"
+   ],
+   "trainingPath": {
+    "type": "certificate",
+    "label": "Short-term certificate or license program",
+    "typicalLength": "Weeks to about a year",
+    "steps": [
+     "Compare approved training programs (community college or training provider)",
+     "Ask a career coach whether you may qualify for training funds (for example WIOA)",
+     "Finish the program and any required state exam or license"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "29-1141",
+   "onetCode": "29-1141.00",
+   "onetTitle": "Registered Nurses",
+   "title": "Registered Nurses",
+   "field": "healthcare",
+   "tags": [
+    "caring",
+    "people",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 27010,
+    "medianHourly": 43.57,
+    "medianAnnual": 90620.0,
+    "hourly25th": 39.02,
+    "hourly75th": 49.84,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 5.6,
+    "annualOpenings": 180800,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Bachelor's degree",
+   "entryEducationRank": 4,
+   "workExperience": "None",
+   "onTheJobTraining": "None",
+   "demandLevel": "High",
+   "keySkills": [
+    "Active Listening",
+    "Critical Thinking",
+    "Speaking",
+    "Social Perceptiveness",
+    "Coordination",
+    "Service Orientation"
+   ],
+   "trainingPath": {
+    "type": "bachelor",
+    "label": "Bachelor's degree (about 4 years)",
+    "typicalLength": "About 4 years full time",
+    "steps": [
+     "Start with a related entry-level job or certificate",
+     "Talk to a college advisor about transfer and part-time options",
+     "Apply for financial aid (FAFSA)"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "31-9091",
+   "onetCode": "31-9091.00",
+   "onetTitle": "Dental Assistants",
+   "title": "Dental Assistants",
+   "field": "healthcare",
+   "tags": [
+    "caring",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 3540,
+    "medianHourly": 24.07,
+    "medianAnnual": 50060.0,
+    "hourly25th": 23.13,
+    "hourly75th": 27.76,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 7.4,
+    "annualOpenings": 53000,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Postsecondary nondegree award",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "None",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Speaking",
+    "Reading Comprehension",
+    "Instructing",
+    "Service Orientation",
+    "Social Perceptiveness"
+   ],
+   "trainingPath": {
+    "type": "certificate",
+    "label": "Short-term certificate or license program",
+    "typicalLength": "Weeks to about a year",
+    "steps": [
+     "Compare approved training programs (community college or training provider)",
+     "Ask a career coach whether you may qualify for training funds (for example WIOA)",
+     "Finish the program and any required state exam or license"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "29-2042",
+   "onetCode": "29-2042.00",
+   "onetTitle": "Emergency Medical Technicians",
+   "title": "Emergency Medical Technicians",
+   "field": "healthcare",
+   "tags": [
+    "caring",
+    "driving",
+    "people"
+   ],
+   "charlotte": {
+    "employment": 1210,
+    "medianHourly": 21.9,
+    "medianAnnual": 45550.0,
+    "hourly25th": 19.2,
+    "hourly75th": 23.18,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 5.8,
+    "annualOpenings": 13800,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Postsecondary nondegree award",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "None",
+   "demandLevel": "Lower",
+   "keySkills": [],
+   "trainingPath": {
+    "type": "certificate",
+    "label": "Short-term certificate or license program",
+    "typicalLength": "Weeks to about a year",
+    "steps": [
+     "Compare approved training programs (community college or training provider)",
+     "Ask a career coach whether you may qualify for training funds (for example WIOA)",
+     "Finish the program and any required state exam or license"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "43-6013",
+   "onetCode": "43-6013.00",
+   "onetTitle": "Medical Secretaries and Administrative Assistants",
+   "title": "Medical Secretaries and Administrative Assistants",
+   "field": "healthcare",
+   "tags": [
+    "office",
+    "computers",
+    "customer"
+   ],
+   "charlotte": {
+    "employment": 13380,
+    "medianHourly": 21.95,
+    "medianAnnual": 45650.0,
+    "hourly25th": 18.68,
+    "hourly75th": 23.13,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 4.8,
+    "annualOpenings": 89200,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Moderate-term on-the-job training",
+   "demandLevel": "High",
+   "keySkills": [
+    "Speaking",
+    "Active Listening",
+    "Reading Comprehension",
+    "Service Orientation",
+    "Complex Problem Solving",
+    "Coordination"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "47-2111",
+   "onetCode": "47-2111.00",
+   "onetTitle": "Electricians",
+   "title": "Electricians",
+   "field": "trades",
+   "tags": [
+    "building",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 5250,
+    "medianHourly": 28.41,
+    "medianAnnual": 59080.0,
+    "hourly25th": 23.5,
+    "hourly75th": 30.95,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 9.2,
+    "annualOpenings": 72700,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Apprenticeship",
+   "demandLevel": "High",
+   "keySkills": [
+    "Active Listening",
+    "Critical Thinking",
+    "Speaking",
+    "Troubleshooting",
+    "Repairing",
+    "Installation"
+   ],
+   "trainingPath": {
+    "type": "apprenticeship",
+    "label": "Registered apprenticeship (earn while you learn)",
+    "typicalLength": "Usually multi-year, paid",
+    "steps": [
+     "Ask a career coach about local apprenticeship openings",
+     "Apply to an apprenticeship sponsor or pre-apprenticeship program",
+     "Work and train at the same time while you earn"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "49-9021",
+   "onetCode": "49-9021.00",
+   "onetTitle": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+   "title": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+   "field": "trades",
+   "tags": [
+    "building",
+    "driving"
+   ],
+   "charlotte": {
+    "employment": 3860,
+    "medianHourly": 28.77,
+    "medianAnnual": 59840.0,
+    "hourly25th": 23.05,
+    "hourly75th": 33.54,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 10.9,
+    "annualOpenings": 40600,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Postsecondary nondegree award",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "Long-term on-the-job training",
+   "demandLevel": "High",
+   "keySkills": [
+    "Critical Thinking",
+    "Reading Comprehension",
+    "Active Learning",
+    "Operations Monitoring",
+    "Troubleshooting",
+    "Repairing"
+   ],
+   "trainingPath": {
+    "type": "certificate",
+    "label": "Short-term certificate or license program",
+    "typicalLength": "Weeks to about a year",
+    "steps": [
+     "Compare approved training programs (community college or training provider)",
+     "Ask a career coach whether you may qualify for training funds (for example WIOA)",
+     "Finish the program and any required state exam or license"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "47-2152",
+   "onetCode": "47-2152.00",
+   "onetTitle": "Plumbers, Pipefitters, and Steamfitters",
+   "title": "Plumbers, Pipefitters, and Steamfitters",
+   "field": "trades",
+   "tags": [
+    "building"
+   ],
+   "charlotte": {
+    "employment": 3840,
+    "medianHourly": 28.22,
+    "medianAnnual": 58690.0,
+    "hourly25th": 22.8,
+    "hourly75th": 30.88,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 6.8,
+    "annualOpenings": 42000,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Apprenticeship",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Critical Thinking",
+    "Monitoring",
+    "Speaking",
+    "Judgment and Decision Making",
+    "Repairing",
+    "Troubleshooting"
+   ],
+   "trainingPath": {
+    "type": "apprenticeship",
+    "label": "Registered apprenticeship (earn while you learn)",
+    "typicalLength": "Usually multi-year, paid",
+    "steps": [
+     "Ask a career coach about local apprenticeship openings",
+     "Apply to an apprenticeship sponsor or pre-apprenticeship program",
+     "Work and train at the same time while you earn"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "51-4121",
+   "onetCode": "51-4121.00",
+   "onetTitle": "Welders, Cutters, Solderers, and Brazers",
+   "title": "Welders, Cutters, Solderers, and Brazers",
+   "field": "trades",
+   "tags": [
+    "building",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 3370,
+    "medianHourly": 26.96,
+    "medianAnnual": 56070.0,
+    "hourly25th": 22.8,
+    "hourly75th": 30.17,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 2.4,
+    "annualOpenings": 40300,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Moderate-term on-the-job training",
+   "demandLevel": "Lower",
+   "keySkills": [
+    "Monitoring",
+    "Quality Control Analysis"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "47-2031",
+   "onetCode": "47-2031.00",
+   "onetTitle": "Carpenters",
+   "title": "Carpenters",
+   "field": "trades",
+   "tags": [
+    "building"
+   ],
+   "charlotte": {
+    "employment": 3730,
+    "medianHourly": 24.5,
+    "medianAnnual": 50960.0,
+    "hourly25th": 22.52,
+    "hourly75th": 28.49,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 3.9,
+    "annualOpenings": 62800,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Apprenticeship",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Critical Thinking",
+    "Monitoring",
+    "Coordination",
+    "Quality Control Analysis",
+    "Complex Problem Solving"
+   ],
+   "trainingPath": {
+    "type": "apprenticeship",
+    "label": "Registered apprenticeship (earn while you learn)",
+    "typicalLength": "Usually multi-year, paid",
+    "steps": [
+     "Ask a career coach about local apprenticeship openings",
+     "Apply to an apprenticeship sponsor or pre-apprenticeship program",
+     "Work and train at the same time while you earn"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "49-3023",
+   "onetCode": "49-3023.00",
+   "onetTitle": "Automotive Service Technicians and Mechanics",
+   "title": "Automotive Service Technicians and Mechanics",
+   "field": "trades",
+   "tags": [
+    "building",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 7990,
+    "medianHourly": 25.8,
+    "medianAnnual": 53660.0,
+    "hourly25th": 18.17,
+    "hourly75th": 35.38,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 5.0,
+    "annualOpenings": 66200,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Postsecondary nondegree award",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Critical Thinking",
+    "Active Listening",
+    "Monitoring",
+    "Repairing",
+    "Troubleshooting",
+    "Equipment Maintenance"
+   ],
+   "trainingPath": {
+    "type": "certificate",
+    "label": "Short-term certificate or license program",
+    "typicalLength": "Weeks to about a year",
+    "steps": [
+     "Compare approved training programs (community college or training provider)",
+     "Ask a career coach whether you may qualify for training funds (for example WIOA)",
+     "Finish the program and any required state exam or license"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "49-9071",
+   "onetCode": "49-9071.00",
+   "onetTitle": "Maintenance and Repair Workers, General",
+   "title": "Maintenance and Repair Workers, General",
+   "field": "trades",
+   "tags": [
+    "building"
+   ],
+   "charlotte": {
+    "employment": 11460,
+    "medianHourly": 24.52,
+    "medianAnnual": 51000.0,
+    "hourly25th": 21.16,
+    "hourly75th": 30.26,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 4.2,
+    "annualOpenings": 148700,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Moderate-term on-the-job training",
+   "demandLevel": "High",
+   "keySkills": [
+    "Critical Thinking",
+    "Active Learning",
+    "Monitoring",
+    "Equipment Maintenance",
+    "Repairing",
+    "Troubleshooting"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "53-3032",
+   "onetCode": "53-3032.00",
+   "onetTitle": "Heavy and Tractor-Trailer Truck Drivers",
+   "title": "Heavy and Tractor-Trailer Truck Drivers",
+   "field": "logistics",
+   "tags": [
+    "driving"
+   ],
+   "charlotte": {
+    "employment": 18700,
+    "medianHourly": 26.98,
+    "medianAnnual": 56120.0,
+    "hourly25th": 22.89,
+    "hourly75th": 30.98,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 3.8,
+    "annualOpenings": 214500,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Postsecondary nondegree award",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "High",
+   "keySkills": [
+    "Monitoring",
+    "Critical Thinking",
+    "Reading Comprehension",
+    "Operation and Control",
+    "Operations Monitoring",
+    "Time Management"
+   ],
+   "trainingPath": {
+    "type": "certificate",
+    "label": "Short-term certificate or license program",
+    "typicalLength": "Weeks to about a year",
+    "steps": [
+     "Compare approved training programs (community college or training provider)",
+     "Ask a career coach whether you may qualify for training funds (for example WIOA)",
+     "Finish the program and any required state exam or license"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "53-3033",
+   "onetCode": "53-3033.00",
+   "onetTitle": "Light Truck Drivers",
+   "title": "Light Truck Drivers",
+   "field": "logistics",
+   "tags": [
+    "driving",
+    "customer"
+   ],
+   "charlotte": {
+    "employment": 9560,
+    "medianHourly": 20.61,
+    "medianAnnual": 42860.0,
+    "hourly25th": 17.27,
+    "hourly75th": 23.28,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 6.3,
+    "annualOpenings": 107200,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Monitoring",
+    "Reading Comprehension",
+    "Operation and Control",
+    "Time Management"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "53-7062",
+   "onetCode": "53-7062.00",
+   "onetTitle": "Laborers and Freight, Stock, and Material Movers, Hand",
+   "title": "Laborers and Freight, Stock, and Material Movers, Hand",
+   "field": "logistics",
+   "tags": [
+    "warehouse"
+   ],
+   "charlotte": {
+    "employment": 40540,
+    "medianHourly": 18.68,
+    "medianAnnual": 38850.0,
+    "hourly25th": 17.31,
+    "hourly75th": 21.36,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 1.8,
+    "annualOpenings": 340500,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "No formal educational credential",
+   "entryEducationRank": 0,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Coordination"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "53-7051",
+   "onetCode": "53-7051.00",
+   "onetTitle": "Industrial Truck and Tractor Operators",
+   "title": "Industrial Truck and Tractor Operators",
+   "field": "logistics",
+   "tags": [
+    "warehouse",
+    "driving"
+   ],
+   "charlotte": {
+    "employment": 8330,
+    "medianHourly": 21.1,
+    "medianAnnual": 43880.0,
+    "hourly25th": 18.52,
+    "hourly75th": 22.84,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 1.5,
+    "annualOpenings": 64700,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "No formal educational credential",
+   "entryEducationRank": 0,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Lower",
+   "keySkills": [
+    "Operation and Control",
+    "Operations Monitoring",
+    "Coordination"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "43-5071",
+   "onetCode": "43-5071.00",
+   "onetTitle": "Shipping, Receiving, and Inventory Clerks",
+   "title": "Shipping, Receiving, and Inventory Clerks",
+   "field": "logistics",
+   "tags": [
+    "warehouse",
+    "computers",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 6260,
+    "medianHourly": 21.62,
+    "medianAnnual": 44960.0,
+    "hourly25th": 18.4,
+    "hourly75th": 24.38,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": -7.6,
+    "annualOpenings": 61300,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Lower",
+   "keySkills": [
+    "Speaking",
+    "Active Listening",
+    "Reading Comprehension",
+    "Time Management"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "15-1232",
+   "onetCode": "15-1232.00",
+   "onetTitle": "Computer User Support Specialists",
+   "title": "Computer User Support Specialists",
+   "field": "tech",
+   "tags": [
+    "computers",
+    "customer"
+   ],
+   "charlotte": {
+    "employment": 5250,
+    "medianHourly": 28.95,
+    "medianAnnual": 60220.0,
+    "hourly25th": 23.65,
+    "hourly75th": 36.32,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": -3.5,
+    "annualOpenings": 39700,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Some college, no degree",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "Moderate-term on-the-job training",
+   "demandLevel": "Lower",
+   "keySkills": [
+    "Active Listening",
+    "Reading Comprehension",
+    "Speaking",
+    "Complex Problem Solving",
+    "Judgment and Decision Making",
+    "Service Orientation"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "15-1212",
+   "onetCode": "15-1212.00",
+   "onetTitle": "Information Security Analysts",
+   "title": "Information Security Analysts",
+   "field": "tech",
+   "tags": [
+    "computers",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 2640,
+    "medianHourly": 63.19,
+    "medianAnnual": 131440.0,
+    "hourly25th": 49.58,
+    "hourly75th": 79.68,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 21.0,
+    "annualOpenings": 14100,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Bachelor's degree",
+   "entryEducationRank": 4,
+   "workExperience": "Less than 5 years",
+   "onTheJobTraining": "None",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Reading Comprehension",
+    "Critical Thinking",
+    "Active Listening",
+    "Complex Problem Solving",
+    "Judgment and Decision Making",
+    "Systems Analysis"
+   ],
+   "trainingPath": {
+    "type": "bachelor",
+    "label": "Bachelor's degree (about 4 years)",
+    "typicalLength": "About 4 years full time",
+    "steps": [
+     "Start with a related entry-level job or certificate",
+     "Talk to a college advisor about transfer and part-time options",
+     "Apply for financial aid (FAFSA)"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "43-4051",
+   "onetCode": "43-4051.00",
+   "onetTitle": "Customer Service Representatives",
+   "title": "Customer Service Representatives",
+   "field": "office",
+   "tags": [
+    "customer",
+    "computers",
+    "people"
+   ],
+   "charlotte": {
+    "employment": 26120,
+    "medianHourly": 21.63,
+    "medianAnnual": 44980.0,
+    "hourly25th": 17.79,
+    "hourly75th": 24.35,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": -5.3,
+    "annualOpenings": 289500,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Speaking",
+    "Reading Comprehension",
+    "Service Orientation",
+    "Complex Problem Solving",
+    "Time Management"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "43-3031",
+   "onetCode": "43-3031.00",
+   "onetTitle": "Bookkeeping, Accounting, and Auditing Clerks",
+   "title": "Bookkeeping, Accounting, and Auditing Clerks",
+   "field": "office",
+   "tags": [
+    "money",
+    "computers",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 11740,
+    "medianHourly": 24.43,
+    "medianAnnual": 50800.0,
+    "hourly25th": 21.13,
+    "hourly75th": 29.2,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": -5.6,
+    "annualOpenings": 144100,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Some college, no degree",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "Moderate-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Mathematics",
+    "Active Listening",
+    "Critical Thinking",
+    "Time Management"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "43-6014",
+   "onetCode": "43-6014.00",
+   "onetTitle": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+   "title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+   "field": "office",
+   "tags": [
+    "office",
+    "computers",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 11330,
+    "medianHourly": 22.5,
+    "medianAnnual": 46800.0,
+    "hourly25th": 18.55,
+    "hourly75th": 25.65,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": -6.0,
+    "annualOpenings": 163900,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Speaking",
+    "Reading Comprehension",
+    "Service Orientation",
+    "Time Management",
+    "Coordination"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "43-4171",
+   "onetCode": "43-4171.00",
+   "onetTitle": "Receptionists and Information Clerks",
+   "title": "Receptionists and Information Clerks",
+   "field": "office",
+   "tags": [
+    "customer",
+    "office",
+    "people"
+   ],
+   "charlotte": {
+    "employment": 5880,
+    "medianHourly": 17.45,
+    "medianAnnual": 36300.0,
+    "hourly25th": 13.94,
+    "hourly75th": 20.0,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": -1.7,
+    "annualOpenings": 105100,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Lower",
+   "keySkills": [
+    "Speaking",
+    "Active Listening",
+    "Critical Thinking",
+    "Service Orientation",
+    "Social Perceptiveness",
+    "Coordination"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "13-2011",
+   "onetCode": "13-2011.00",
+   "onetTitle": "Accountants and Auditors",
+   "title": "Accountants and Auditors",
+   "field": "office",
+   "tags": [
+    "money",
+    "computers",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 16820,
+    "medianHourly": 44.67,
+    "medianAnnual": 92910.0,
+    "hourly25th": 34.82,
+    "hourly75th": 62.02,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 5.0,
+    "annualOpenings": 115300,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Bachelor's degree",
+   "entryEducationRank": 4,
+   "workExperience": "None",
+   "onTheJobTraining": "None",
+   "demandLevel": "High",
+   "keySkills": [
+    "Reading Comprehension",
+    "Active Listening",
+    "Critical Thinking",
+    "Complex Problem Solving",
+    "Judgment and Decision Making",
+    "Social Perceptiveness"
+   ],
+   "trainingPath": {
+    "type": "bachelor",
+    "label": "Bachelor's degree (about 4 years)",
+    "typicalLength": "About 4 years full time",
+    "steps": [
+     "Start with a related entry-level job or certificate",
+     "Talk to a college advisor about transfer and part-time options",
+     "Apply for financial aid (FAFSA)"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "35-2014",
+   "onetCode": "35-2014.00",
+   "onetTitle": "Cooks, Restaurant",
+   "title": "Cooks, Restaurant",
+   "field": "hospitality",
+   "tags": [
+    "cooking"
+   ],
+   "charlotte": {
+    "employment": 14430,
+    "medianHourly": 17.8,
+    "medianAnnual": 37030.0,
+    "hourly25th": 14.55,
+    "hourly75th": 20.11,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 12.1,
+    "annualOpenings": 218600,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "No formal educational credential",
+   "entryEducationRank": 0,
+   "workExperience": "Less than 5 years",
+   "onTheJobTraining": "Moderate-term on-the-job training",
+   "demandLevel": "High",
+   "keySkills": [
+    "Critical Thinking",
+    "Monitoring",
+    "Speaking",
+    "Time Management"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "41-2031",
+   "onetCode": "41-2031.00",
+   "onetTitle": "Retail Salespersons",
+   "title": "Retail Salespersons",
+   "field": "hospitality",
+   "tags": [
+    "customer",
+    "people",
+    "money"
+   ],
+   "charlotte": {
+    "employment": 35150,
+    "medianHourly": 16.14,
+    "medianAnnual": 33580.0,
+    "hourly25th": 13.76,
+    "hourly75th": 18.0,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": -0.3,
+    "annualOpenings": 520600,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "No formal educational credential",
+   "entryEducationRank": 0,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Speaking",
+    "Critical Thinking",
+    "Persuasion",
+    "Service Orientation",
+    "Negotiation"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "41-2011",
+   "onetCode": "41-2011.00",
+   "onetTitle": "Cashiers",
+   "title": "Cashiers",
+   "field": "hospitality",
+   "tags": [
+    "customer",
+    "money"
+   ],
+   "charlotte": {
+    "employment": 27350,
+    "medianHourly": 14.24,
+    "medianAnnual": 29610.0,
+    "hourly25th": 13.41,
+    "hourly75th": 16.1,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": -6.5,
+    "annualOpenings": 521300,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "No formal educational credential",
+   "entryEducationRank": 0,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Speaking",
+    "Service Orientation",
+    "Social Perceptiveness"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "37-2011",
+   "onetCode": "37-2011.00",
+   "onetTitle": "Janitors and Cleaners, Except Maids and Housekeeping Cleaners",
+   "title": "Janitors and Cleaners, Except Maids and Housekeeping Cleaners",
+   "field": "hospitality",
+   "tags": [
+    "building"
+   ],
+   "charlotte": {
+    "employment": 13760,
+    "medianHourly": 17.12,
+    "medianAnnual": 35600.0,
+    "hourly25th": 14.22,
+    "hourly75th": 18.02,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 2.2,
+    "annualOpenings": 321800,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "No formal educational credential",
+   "entryEducationRank": 0,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Speaking"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "33-9032",
+   "onetCode": "33-9032.00",
+   "onetTitle": "Security Guards",
+   "title": "Security Guards",
+   "field": "hospitality",
+   "tags": [
+    "people",
+    "detail"
+   ],
+   "charlotte": {
+    "employment": 12020,
+    "medianHourly": 16.83,
+    "medianAnnual": 35010.0,
+    "hourly25th": 15.92,
+    "hourly75th": 20.65,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 0.9,
+    "annualOpenings": 156000,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Medium",
+   "keySkills": [
+    "Active Listening",
+    "Monitoring",
+    "Speaking",
+    "Coordination",
+    "Judgment and Decision Making",
+    "Social Perceptiveness"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "39-9011",
+   "onetCode": "39-9011.00",
+   "onetTitle": "Childcare Workers",
+   "title": "Childcare Workers",
+   "field": "education",
+   "tags": [
+    "caring",
+    "people"
+   ],
+   "charlotte": {
+    "employment": 3790,
+    "medianHourly": 14.61,
+    "medianAnnual": 30390.0,
+    "hourly25th": 11.89,
+    "hourly75th": 17.57,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": -2.0,
+    "annualOpenings": 150300,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Short-term on-the-job training",
+   "demandLevel": "Lower",
+   "keySkills": [
+    "Monitoring",
+    "Active Listening",
+    "Critical Thinking",
+    "Service Orientation",
+    "Social Perceptiveness",
+    "Coordination"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "25-9045",
+   "onetCode": null,
+   "onetTitle": null,
+   "title": "Teaching Assistants, Except Postsecondary",
+   "field": "education",
+   "tags": [
+    "caring",
+    "people"
+   ],
+   "charlotte": {
+    "employment": 7850,
+    "medianHourly": null,
+    "medianAnnual": 29730.0,
+    "hourly25th": null,
+    "hourly75th": null,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": -0.3,
+    "annualOpenings": 176200,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "Some college, no degree",
+   "entryEducationRank": 2,
+   "workExperience": "None",
+   "onTheJobTraining": "None",
+   "demandLevel": "Lower",
+   "keySkills": [],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "51-9061",
+   "onetCode": "51-9061.00",
+   "onetTitle": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+   "title": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+   "field": "manufacturing",
+   "tags": [
+    "detail",
+    "warehouse"
+   ],
+   "charlotte": {
+    "employment": 5060,
+    "medianHourly": 22.92,
+    "medianAnnual": 47670.0,
+    "hourly25th": 18.88,
+    "hourly75th": 29.14,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 2.5,
+    "annualOpenings": 66700,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Moderate-term on-the-job training",
+   "demandLevel": "Lower",
+   "keySkills": [
+    "Critical Thinking",
+    "Writing",
+    "Active Listening",
+    "Quality Control Analysis",
+    "Judgment and Decision Making",
+    "Operations Monitoring"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  },
+  {
+   "soc": "51-4041",
+   "onetCode": "51-4041.00",
+   "onetTitle": "Machinists",
+   "title": "Machinists",
+   "field": "manufacturing",
+   "tags": [
+    "building",
+    "detail",
+    "computers"
+   ],
+   "charlotte": {
+    "employment": 2390,
+    "medianHourly": 28.95,
+    "medianAnnual": 60210.0,
+    "hourly25th": 23.29,
+    "hourly75th": 32.14,
+    "source": "BLS OEWS May 2025, Charlotte-Concord-Gastonia NC-SC MSA (16740)"
+   },
+   "national": {
+    "growthPct2025_35": 1.0,
+    "annualOpenings": 26100,
+    "source": "BLS Employment Projections 2025-35 (national)"
+   },
+   "typicalEntryEducation": "High school diploma or equivalent",
+   "entryEducationRank": 1,
+   "workExperience": "None",
+   "onTheJobTraining": "Long-term on-the-job training",
+   "demandLevel": "Lower",
+   "keySkills": [
+    "Critical Thinking",
+    "Monitoring",
+    "Active Listening",
+    "Operation and Control",
+    "Operations Monitoring",
+    "Complex Problem Solving"
+   ],
+   "trainingPath": {
+    "type": "onthejob",
+    "label": "Apply now and learn on the job",
+    "typicalLength": "Training usually happens on the job",
+    "steps": [
+     "Update a simple resume",
+     "Apply to openings and ask about paid on-the-job training",
+     "Ask a career coach about short courses that help you stand out"
+    ]
+   },
+   "sampleData": true,
+   "sourceRefs": {
+    "wages": "oews",
+    "employment": "oews",
+    "growth": "ep",
+    "entryEducation": "ep",
+    "keySkills": "onet",
+    "demandLevel": "rules",
+    "trainingPath": "rules"
+   }
+  }
+ ],
+ "sources": {
+  "oews": {
+   "name": "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics (OEWS), Charlotte-Concord-Gastonia NC-SC MSA (16740)",
+   "asOf": "May 2025 estimates",
+   "url": "https://www.bls.gov/oes/special-requests/oesm25ma.zip",
+   "retrieved": "2026-12-14"
+  },
+  "ep": {
+   "name": "U.S. Bureau of Labor Statistics, Employment Projections 2025-35 (national), Table 1.2",
+   "asOf": "2025-35 projections",
+   "url": "https://www.bls.gov/emp/ind-occ-matrix/occupation.xlsx",
+   "retrieved": "2026-12-14"
+  },
+  "onet": {
+   "name": "O*NET OnLine occupation summaries (Essential and Transferable Skills)",
+   "asOf": "Retrieved 2026-12-14",
+   "url": "https://www.onetonline.org/",
+   "retrieved": "2026-12-14"
+  },
+  "rules": {
+   "name": "Pathforth demo rules (demand rating and training-path wording derived from the BLS fields above)",
+   "asOf": "2026-12-14",
+   "url": "data/SOURCES.md",
+   "retrieved": "2026-12-14"
+  }
+ }
+}

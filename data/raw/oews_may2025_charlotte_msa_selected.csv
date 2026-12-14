@@ -1,0 +1,37 @@
+OCC_CODE,OCC_TITLE,TOT_EMP,H_MEDIAN,A_MEDIAN,H_PCT25,H_PCT75,LOC_QUOTIENT
+31-1131,Nursing Assistants,13580,18.96,39430,18.02,22.24,1.07
+31-9092,Medical Assistants,6060,22.36,46520,19.13,23.56,0.85
+29-2052,Pharmacy Technicians,3970,22.22,46220,18.17,23.67,0.96
+29-2061,Licensed Practical and Licensed Vocational Nurses,3890,31.32,65140,29.49,35.26,0.69
+29-1141,Registered Nurses,27010,43.57,90620,39.02,49.84,0.91
+31-9091,Dental Assistants,3540,24.07,50060,23.13,27.76,1.05
+29-2042,Emergency Medical Technicians,1210,21.9,45550,19.2,23.18,0.77
+43-6013,Medical Secretaries and Administrative Assistants,13380,21.95,45650,18.68,23.13,1.59
+47-2111,Electricians,5250,28.41,59080,23.5,30.95,0.79
+49-9021,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",3860,28.77,59840,23.05,33.54,1.08
+47-2152,"Plumbers, Pipefitters, and Steamfitters",3840,28.22,58690,22.8,30.88,0.94
+51-4121,"Welders, Cutters, Solderers, and Brazers",3370,26.96,56070,22.8,30.17,0.93
+47-2031,Carpenters,3730,24.5,50960,22.52,28.49,0.64
+49-3023,Automotive Service Technicians and Mechanics,7990,25.8,53660,18.17,35.38,1.3
+49-9071,"Maintenance and Repair Workers, General",11460,24.52,51000,21.16,30.26,0.86
+53-3032,Heavy and Tractor-Trailer Truck Drivers,18700,26.98,56120,22.89,30.98,1.04
+53-3033,Light Truck Drivers,9560,20.61,42860,17.27,23.28,1.11
+53-7062,"Laborers and Freight, Stock, and Material Movers, Hand",40540,18.68,38850,17.31,21.36,1.57
+53-7051,Industrial Truck and Tractor Operators,8330,21.1,43880,18.52,22.84,1.23
+43-5071,"Shipping, Receiving, and Inventory Clerks",6260,21.62,44960,18.4,24.38,0.88
+15-1232,Computer User Support Specialists,5250,28.95,60220,23.65,36.32,0.84
+15-1212,Information Security Analysts,2640,63.19,131440,49.58,79.68,1.58
+43-4051,Customer Service Representatives,26120,21.63,44980,17.79,24.35,1.15
+43-3031,"Bookkeeping, Accounting, and Auditing Clerks",11740,24.43,50800,21.13,29.2,0.98
+43-6014,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",11330,22.5,46800,18.55,25.65,0.76
+43-4171,Receptionists and Information Clerks,5880,17.45,36300,13.94,20,0.74
+13-2011,Accountants and Auditors,16820,44.67,92910,34.82,62.02,1.33
+35-2014,"Cooks, Restaurant",14430,17.8,37030,14.55,20.11,1.17
+41-2031,Retail Salespersons,35150,16.14,33580,13.76,18,1.03
+41-2011,Cashiers,27350,14.24,29610,13.41,16.1,1.01
+37-2011,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",13760,17.12,35600,14.22,18.02,0.71
+33-9032,Security Guards,12020,16.83,35010,15.92,20.65,1.07
+39-9011,Childcare Workers,3790,14.61,30390,11.89,17.57,0.84
+25-9045,"Teaching Assistants, Except Postsecondary",7850,*,29730,*,*,0.63
+51-9061,"Inspectors, Testers, Sorters, Samplers, and Weighers",5060,22.92,47670,18.88,29.14,0.97
+51-4041,Machinists,2390,28.95,60210,23.29,32.14,0.95
