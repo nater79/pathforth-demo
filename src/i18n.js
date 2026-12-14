@@ -1,13 +1,13 @@
 // Translation helper. All UI strings live in i18n/<lang>.json. English is the source.
-// es.json is a DRAFT stub; any missing key falls back to English, then to the key itself.
+// es.json is a draft; any missing key falls back to English, then to the key itself.
 // Usage: await loadLang("en"); t("plan.title"); t("chat.progress", { i: 2, n: 12 })
 const dicts = {};
 let current = "en";
 
 export async function loadLang(code) {
-  if (!dicts.en) dicts.en = await fetch("i18n/en.json").then((r) => r.json());
+  if (!dicts.en) dicts.en = await fetch(new URL("../i18n/en.json",import.meta.url)).then((r) => r.json());
   if (code !== "en" && !dicts[code]) {
-    try { dicts[code] = await fetch("i18n/" + code + ".json").then((r) => r.json()); } catch (e) { code = "en"; }
+    try { dicts[code] = await fetch(new URL("../i18n/" + code + ".json",import.meta.url)).then((r) => r.json()); } catch (e) { code = "en"; }
   }
   current = code;
   document.documentElement.lang = code;

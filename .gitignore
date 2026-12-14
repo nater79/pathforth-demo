@@ -2,3 +2,5 @@ _research/
 node_modules/
 .DS_Store
 qa/node_modules/
+
+qa/evidence/

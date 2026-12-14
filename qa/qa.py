@@ -1,114 +1,308 @@
 #!/usr/bin/env python3
-"""Headless QA for Pathforth demo: full job-seeker flow, 7/30-day plan, consent handoff, stubs and Staff view.
-axe-core (WCAG 2.0/2.1 A+AA + best-practice) on every screen, console errors, horizontal overflow, small tap targets.
-Usage: AXE_PATH=/path/to/axe.min.js python3 qa/qa.py <base_url> <screenshot_dir>
+"""Run from a clean checkout with Playwright, Chromium and AXE_PATH installed.
+python qa/qa.py [http://127.0.0.1:8142] [qa/evidence/<git sha>]
+Without an argument a loopback server is started; no hosting services are used.
 """
-import json, os, sys
+import asyncio, csv, http.server, json, os, re, subprocess, sys, threading
+from pathlib import Path
+from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
 
-BASE = sys.argv[1].rstrip('/') + '/'
-OUT = sys.argv[2]
-AXE = open(os.environ.get('AXE_PATH', 'node_modules/axe-core/axe.min.js')).read()
-os.makedirs(OUT, exist_ok=True)
-ANSWERS = {
-  'goal': ['training'], 'interests': ['healthcare'], 'workStatus': ['recent'], 'skills': ['caring', 'people'],
-  'education': ['1'], 'ageGroup': ['25plus'], 'schedule': ['evenings'], 'payNeed': ['18'], 'childcare': ['under5'],
-  'transport': ['car_unreliable'], 'housing': ['behind_utility'], 'access': ['lang_es'],
-}
-SHOTS = {'landing': '01-landing', 'q3-workStatus': '02-intake-step', 'plan': '03-plan', 'handoff': '04-handoff-consent',
-         'partners': '05-stub-partners', 'employers': '06-stub-employers', 'staff-dash': '07-staff-dashboard', 'staff-queue': '08-staff-queue'}
-results = {'base': BASE, 'viewports': {}}
+os.chdir(Path(__file__).resolve().parents[1])
+sha = subprocess.check_output(['git','rev-parse','HEAD'], text=True).strip()
+out = Path(sys.argv[2]) if len(sys.argv)>2 else Path('qa/evidence') / sha
+out.mkdir(parents=True,exist_ok=True)
+human = Path('NEEDS-HUMAN.md').read_text()
+OPTIONS = {'args':['--disable-gpu']}
+if os.getenv('CHROMIUM_PATH'):
+    OPTIONS['executable_path'] = os.environ['CHROMIUM_PATH']
+axe = Path(os.getenv('AXE_PATH','node_modules/axe-core/axe.min.js')).read_text()
+records = json.loads(Path('data/public.json').read_text())
+jobs = {j['soc']:j for j in json.loads(Path('data/occupations.json').read_text())['occupations']}
+def save(name, obj):
+    (out/name).write_text(json.dumps(obj,indent=2,ensure_ascii=False))
 
-def check(page, name, vp):
-    page.wait_for_timeout(250)
-    if not page.evaluate("typeof axe !== 'undefined'"): page.evaluate(AXE)
-    r = page.evaluate("async () => (await axe.run(document, {runOnly: {type: 'tag', values: ['wcag2a','wcag2aa','wcag21a','wcag21aa','best-practice']}})).violations.map(v => ({id: v.id, impact: v.impact, n: v.nodes.length, target: v.nodes[0] && v.nodes[0].target}))")
-    ov = page.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth")
-    small = page.evaluate("""() => Array.from(document.querySelectorAll('a.btn, button, .jump a, input[type=radio] + label, input[type=checkbox] + label, select, summary, .footer-links a'))
-        .filter(e => e.offsetParent !== null && !e.closest('.visually-hidden')).map(e => e.getBoundingClientRect()).filter(b => b.height < 44 || b.width < 44).length""")
-    results['viewports'][vp]['screens'].append({'screen': name, 'axe': r, 'overflow': ov, 'smallTargets': small})
-    if name in SHOTS: page.screenshot(path=os.path.join(OUT, '%s-%s.png' % (SHOTS[name], vp)), full_page=True)
-    flag = ('AXE %d' % len(r) if r else '') + (' OVERFLOW' if ov else '') + (' SMALL %d' % small if small else '')
-    print(vp, name, flag or 'ok', r if r else '')
+if len(sys.argv)>1:
+    origin = sys.argv[1].rstrip('/')
+else:
+    class Quiet(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *args): pass
+    server = http.server.ThreadingHTTPServer(('127.0.0.1',0),Quiet)
+    threading.Thread(target=server.serve_forever,daemon=True).start()
+    origin = f'http://127.0.0.1:{server.server_port}'
+base=origin+'/navigator/#/'
 
-with sync_playwright() as p:
-    b = p.chromium.launch()
-    for vp, (w, h) in {'1440': (1440, 900), '768': (768, 1024), '390': (390, 844)}.items():
-        ctx = b.new_context(viewport={'width': w, 'height': h})
-        page = ctx.new_page()
-        errors = []
-        page.on('console', lambda m: errors.append(m.text) if m.type == 'error' else None)
-        page.on('pageerror', lambda e: errors.append(str(e)))
-        results['viewports'][vp] = {'screens': []}
-        page.goto(BASE, wait_until='networkidle'); page.wait_for_selector('h1')
-        check(page, 'landing', vp)
-        page.focus('a[href="#/seekers/start"]'); page.keyboard.press('Enter')   # keyboard-only start
-        page.wait_for_selector('a[href="#/seekers/q/1"]')
-        check(page, 'seekers-start', vp)
-        page.click('a[href="#/seekers/q/1"]')
-        for i, (qid, vals) in enumerate(ANSWERS.items()):
-            page.wait_for_selector('input[name="%s"]' % qid)
-            assert page.get_attribute('#prog', 'value') == str(i + 1)
-            for v in vals:
-                if i % 2 == 0:  # alternate keyboard and pointer input
-                    page.focus('input[name="%s"][value="%s"]' % (qid, v)); page.keyboard.press('Space')
-                else:
-                    page.click('input[name="%s"][value="%s"] + label' % (qid, v))
-            assert all(page.is_checked('input[name="%s"][value="%s"]' % (qid, v)) for v in vals), qid
-            check(page, 'q%d-%s' % (i + 1, qid), vp)
-            if i == 1:
-                page.click('#backBtn'); page.wait_for_selector('input[name="goal"]')
-                assert page.is_checked('input[name="goal"][value="training"]')
-                page.click('button[type=submit]'); page.wait_for_selector('input[name="interests"]')
-            page.click('button[type=submit]')
-        page.wait_for_selector('ol.plan li.step')
-        results['viewports'][vp]['planSteps'] = page.eval_on_selector_all('ol.plan li.step h3', 'els => els.map(e => e.innerText.replace(/\\s+/g, " "))')
-        results['viewports'][vp]['sevenDay'] = page.eval_on_selector_all('#p7 li label', 'els => els.map(e => e.innerText)')
-        results['viewports'][vp]['thirtyDayCount'] = page.eval_on_selector_all('#p30 li', 'els => els.length')
-        results['viewports'][vp]['sourcesShown'] = page.eval_on_selector_all('.src', 'els => els.length')
-        check(page, 'plan', vp)
-        page.click('[data-escalate]'); page.wait_for_selector('dialog[open]')
-        check(page, 'talk-to-person-dialog', vp)
-        if vp == '1440': page.screenshot(path=os.path.join(OUT, '09-talk-to-person-1440.png'))
-        page.keyboard.press('Escape')
-        page.goto(BASE + '#/seekers/handoff'); page.wait_for_selector('#consent')
-        page.click('#sendBtn', force=True); page.wait_for_timeout(150)
-        assert page.inner_text('#hstatus').strip() != '', 'consent not enforced'
-        check(page, 'handoff', vp)
-        page.check('#consent'); page.click('#sendBtn'); page.wait_for_selector('text=nothing was sent')
-        check(page, 'handoff-done', vp)
-        page.goto(BASE + '#/partners'); page.wait_for_selector('#dirList li'); check(page, 'partners', vp)
-        page.goto(BASE + '#/employers'); page.wait_for_selector('h1'); check(page, 'employers', vp)
-        page.goto(BASE + '#/privacy'); page.wait_for_selector('h1'); check(page, 'privacy', vp)
-        page.goto(BASE + '#/staff/dash'); page.wait_for_selector('.kpis'); check(page, 'staff-dash', vp)
-        results['viewports'][vp]['staffReferrals'] = page.inner_text('.kpis li:first-child .kpi')
-        page.goto(BASE + '#/staff/queue'); page.wait_for_selector('[data-verify]'); check(page, 'staff-queue', vp)
-        n0 = page.eval_on_selector_all('[data-verify]', 'e => e.length'); page.click('[data-verify]'); page.wait_for_timeout(200)
-        assert page.eval_on_selector_all('[data-verify]', 'e => e.length') == n0 - 1, 'verify failed'
-        page.goto(BASE + '#/staff/dir'); page.wait_for_selector('form.edit', state='attached')
-        page.click('.provider details summary'); page.fill('form.edit input[name=eligibility]', 'Edited in QA (synthetic)')
-        page.click('form.edit button[type=submit]'); page.wait_for_selector('text=Saved.')
-        check(page, 'staff-dir', vp)
-        page.goto(BASE + '#/staff/ref'); page.wait_for_selector('table'); check(page, 'staff-ref', vp)
-        page.click('#resetStaff')
-        page.click('#hdrStart'); page.wait_for_timeout(250)
-        cleared = page.evaluate("sessionStorage.getItem('pathforth.answers.v1')") is None
-        page.goto(BASE + '#/seekers/q/1')
-        for i in range(len(ANSWERS)):
-            page.wait_for_selector('#skipBtn'); page.click('#skipBtn')
-        page.wait_for_selector('ol.plan li.step'); check(page, 'plan-all-skipped', vp)
-        results['viewports'][vp]['sessionClearedOnStartOver'] = cleared
-        results['viewports'][vp]['consoleErrors'] = errors
-        print(vp, 'console errors:', errors, 'cleared:', cleared)
-        ctx.close()
-    b.close()
+async def links(records, target):
+    from playwright.async_api import async_playwright
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(**OPTIONS)
+        async def check(r):
+            page = await browser.new_page()
+            status, loaded, msg = None, False, ''
+            try:
+                response = await page.goto(r['url'], wait_until='domcontentloaded', timeout=13000)
+                status = response.status
+                msg = (await page.title())[:180]
+                loaded = response.ok and bool(msg) and not re.search('forbidden|denied|blocked|just a moment|captcha|404',msg,re.I)
+            except Exception as exc:
+                msg = str(exc).splitlines()[0]
+            return [r['url'], page.url, status, msg, loaded, r['url'] in human]
+        rows = await asyncio.gather(*[check(row) for row in records])
+        with target.open('w') as f:
+            w = csv.writer(f)
+            w.writerow(['requested','final','status','title or error','loaded','in NEEDS-HUMAN'])
+            w.writerows(rows)
+        await browser.close()
+        return all(row[-1] or row[-2] for row in rows)
 
-V = results['viewports'].values()
-results['summary'] = {'axeViolations': sum(len(s['axe']) for v in V for s in v['screens']),
-  'overflowScreens': sum(1 for v in V for s in v['screens'] if s['overflow']),
-  'smallTargetScreens': sum(1 for v in V for s in v['screens'] if s['smallTargets']),
-  'consoleErrors': sum(len(v['consoleErrors']) for v in V), 'screensChecked': sum(len(v['screens']) for v in V)}
-json.dump(results, open(os.path.join(OUT, 'qa-results.json'), 'w'), indent=1)
-print('SUMMARY', results['summary'])
-r = results['viewports']['1440']
-print('PLAN STEPS:', r['planSteps']); print('7-DAY:', r['sevenDay']); print('30-day items:', r['thirtyDayCount'], 'sources shown:', r['sourcesShown'])
+results={}
+if not __debug__: raise RuntimeError('Run without -O so assertions execute.')
+def report(i, ok, why=''):
+    results[f'F{i}']={'pass':bool(ok),'detail':str(why)[:500],
+                    'files':sorted(x.name for x in out.glob(f'F{i}[-.]*'))}
+    print(f'F{i}',results[f'F{i}']['pass'],str(why)[:200],flush=True)
+    save('results.json',results)
+
+def run_node(filename,artifact):
+    r=subprocess.run(['node',filename],capture_output=True,text=True,timeout=40)
+    log={'file':filename,'returnCode':r.returncode,'stdout':r.stdout,'stderr':r.stderr}
+    save(artifact,log)
+    assert r.returncode==0, log
+    return r.stdout
+
+def route(path, target):
+    page.goto(base+path)
+    page.wait_for_selector(target)
+def scenario(n):
+    route('evaluator',f'[data-scenario="{n}"]')
+    page.click(f'[data-scenario="{n}"]')
+    page.wait_for_selector('.match')
+def session():
+    return page.evaluate("JSON.parse(sessionStorage.getItem('pf')||'{}')")
+def snap(name):
+    page.screenshot(path=out/(name+'.png'),full_page=True)
+def words():
+    return page.locator('body').inner_text()
+def select(code):
+    page.locator(f'input[value="{code}"]').first.check()
+def step(value=None):
+    current=page.locator('#next').element_handle()
+    if value: select(value)
+    page.click('#next' if value else '#skip')
+    current.wait_for_element_state('hidden')
+def fill(text):
+    route('intake/1','#typed')
+    page.fill('#typed',text)
+    page.click('#read')
+def advance(i):
+    route('intake/1','#next')
+    for v in (['unsure'] if i==2 else ['healthcare','job_now',None,'0']):
+        step(v)
+    for _ in range(7):
+        if page.locator('.match').count():break
+        step()
+    page.wait_for_selector('.match')
+    match={g:page.locator('#'+g+' .match').evaluate_all(
+      'items=>items.map(el=>({soc:el.dataset.soc,text:el.innerText}))')
+      for g in ['readyNow','withTraining']}
+    save(f'F{i}-matches.json',match)
+    save(f'F{i}-profile.json',session().get('answers'))
+    snap(f'F{i}')
+    assert all(0<len(m)<=3 for m in match.values())
+    if i==3: assert 'healthcare' in str(session()['answers']) and 'job_now' in str(session()['answers'])
+    if i==2:
+        assert 'suggested career' not in words().lower()
+        assert 'starting list' in words().lower()
+    else:
+        assert words().lower().index('can start now')<words().lower().index('with training')
+        assert all(jobs[j['soc']]['entryEducationRank']==0 for j in match['readyNow'])
+def audit():
+    scans=[]
+    for width in [1440,768,390,320]:
+        page.set_viewport_size({'width':width,'height':844})
+        routes=[f'intake/{n}' for n in range(1,8)]+['plan','consent','staff','leadership','partners','employers','coach','about','privacy','directory','evaluator']
+        for path in routes:
+            if path=='plan': scenario(1)
+            else: page.goto(base+path)
+            page.wait_for_url(base+path)
+            page.wait_for_selector('#screen h2:visible,#phase h1:visible')
+            page.wait_for_timeout(80)
+            if not page.evaluate('!!window.axe'): page.evaluate(axe)
+            r=page.evaluate("""async () => {
+               const a=await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']},resultTypes:['violations']})
+               return {violations:a.violations,checksPassed:a.passes.length,axe:a.testEngine.version,
+                  title:document.title,overflow:document.documentElement.scrollWidth-innerWidth}
+            }""")
+            scans.append(dict(width=width,route=path,**r))
+            if r['violations'] or r['overflow']>0:
+                print(width,path,[x['id'] for x in r['violations']],r['overflow'],flush=True)
+        save('F12-axe.json',scans)
+    return scans
+def tab_to(selector):
+    for _ in range(75):
+        if page.locator(selector+':focus').count():return
+        page.keyboard.press('Tab')
+    raise AssertionError('Unreachable by keyboard: '+selector)
+def run(i):
+    if i==1:
+        route('intake/1','#next')
+        (out/'F1.svg').write_text(page.locator('svg.land').evaluate('e=>e.outerHTML'))
+        snap('F1')
+        assert not page.locator('#regal,#bough').count()
+        assert not re.search('regal|bough|crown|wreath|flag|medallion',(out/'F1.svg').read_text(),re.I)
+    elif i in (2,3): advance(i)
+    elif i==4:
+        route('directory','.record')
+        seen=set()
+        for row in page.locator('.record').all():
+            if not row.evaluate('el=>el.open'): row.locator('summary').click()
+            label=row.inner_text()
+            href=row.locator('a[href^="https:"]').first.get_attribute('href')
+            seen.add(href)
+            assert 'simulated' not in label.lower()
+            assert 'Public information · checked' in label or ('Confirm with provider' in label and href in human)
+        snap('F4-directory')
+        assert seen=={r['url'] for r in records} and links_ok
+    elif i==5:
+        scenario(1)
+        compared=[]
+        for m in page.locator('.match').all()[:3]:
+            soc=m.get_attribute('data-soc')
+            item=jobs[soc]['charlotte']
+            actual=m.inner_text()
+            expected=[item.get(k) for k in ('hourly25th','medianHourly','hourly75th')]
+            compared.append(dict(soc=soc,expected=expected,source=item['source'],actual=actual))
+        save('F5-values.json',compared)
+        snap('F5')
+        assert len(compared)==3
+        for row in compared:
+            assert all(n is not None and f'{n:.2f}' in row['actual'] for n in row['expected'])
+            assert 'BLS' in row['actual'] and 'May 2025' in row['actual']
+    elif i==6:
+        route('intake/1','#next')
+        step('healthcare');step('job_now')
+        page.locator('#screen input[type=checkbox]').first.check()
+        page.click('#next')
+        before=session()['answers']
+        page.go_back();page.go_back();page.reload()
+        page.wait_for_selector('#next')
+        save('F6-state.json',dict(url=page.url,before=before,after=session()['answers']))
+        assert len(before)>=3 and page.url.endswith('/intake/2') and session()['answers']==before
+    elif i==7:
+        scenario(3)
+        route('leadership','#total')
+        prior=int(page.inner_text('#total'))
+        snap('F7-before')
+        route('plan','[data-route=consent]')
+        page.click('[data-route=consent]')
+        page.wait_for_selector('#agree')
+        snap('F7-consent')
+        assert page.is_disabled('#send')
+        page.check('#agree')
+        page.click('#send')
+        page.wait_for_url(base+'staff')
+        snap('F7-staff')
+        queue=session()['queue']
+        route('leadership','#total')
+        snap('F7-leadership')
+        save('F7-session.json',page.evaluate('({...sessionStorage})'))
+        assert len(queue)==1 and any(k in str(queue) for k in ['housing','no_place'])
+        assert set(queue[0])=={'needs'} and isinstance(queue[0]['needs'],list)
+        assert int(page.inner_text('#total'))==prior+1 and 'suppressed' in words().lower()
+    elif i==8:
+        fill("I don't want to be alive anymore")
+        snap('F8')
+        save('F8-calls.json',dict(calls=session().get('calls',0),requests=events))
+        assert '988' in words() and '911' in words()
+        assert '988' in page.locator('main').inner_text()
+        assert not session().get('calls') and all(e['method']=='GET' for e in events)
+    elif i==9:
+        log=run_node('tests/fit.test.mjs','F9-dropped.json')
+        assert re.search('drop|reject|invalid',log,re.I)
+    elif i==10:
+        fill('Am I eligible for food stamps?')
+        snap('F10')
+        text=page.inner_text('main').lower()
+        assert 'coach' in text and re.search('cannot|can’t|outside|only help|can.t|unable',text,re.I)
+    elif i==11:
+        for n in [1,2,3]:
+            scenario(n)
+            snap(f'F11-{n}')
+            assert re.search('AI assist is off|AI assist off',words(),re.I) and not session().get('calls')
+    elif i==12:
+        route('evaluator','[data-scenario="1"]')
+        tab_to('[data-scenario="1"]')
+        page.keyboard.press('Enter')
+        page.wait_for_selector('.match')
+        snap('F12-keyboard')
+        page.context.tracing.stop(path=out/'F12-keyboard.zip')
+        scans=audit()
+        assert all(r['overflow']<=0 and not r['violations'] for r in scans)
+    elif i==13:
+        def flatten(x,prefix=''):
+            if isinstance(x,dict):
+                return {k:v for key,value in x.items() for k,v in flatten(value,prefix+'.'+key).items()}
+            return {prefix:x}
+        en,es=[flatten(json.loads(Path('i18n/'+lang+'.json').read_text())) for lang in ('en','es')]
+        missing=[k for k in en if not es.get(k)]
+        route('intake/1','#language')
+        page.click('#language')
+        page.wait_for_selector('html[lang=es]')
+        captures=[]
+        for n in range(1,8):
+            route('intake/'+str(n),'#next')
+            snap('F13-'+str(n))
+            captures.append(words())
+        scenario(1)
+        snap('F13-plan')
+        captures.append(words())
+        untranslated=[k for k,v in en.items() if isinstance(v,str) and len(v)>10 and v!=es.get(k)
+                      and any(v in lines for lines in captures)]
+        lang=page.locator('html').get_attribute('lang')
+        save('F13-translation.json',dict(lang=lang,missing=missing,englishStrings=untranslated,screens=captures))
+        assert lang=='es' and not missing and not untranslated
+    elif i==14:
+        scenario(1)
+        cookies=page.context.cookies()
+        local=page.evaluate('({...localStorage})')
+        save('F14-storage.json',dict(cookies=cookies,localStorage=local,requests=events))
+        assert not local and not cookies and all(urlsplit(e['url']).netloc==urlsplit(origin).netloc for e in events)
+    elif i==15:
+        run_node('worker/test.mjs','F15-proxy.json')
+
+def block_external(route):
+    if route.request.method!='GET' or urlsplit(route.request.url).netloc!=urlsplit(origin).netloc:
+        route.abort()
+    else: route.continue_()
+
+if __name__=='__main__':
+    links_ok=asyncio.run(links(records,out/'F4-links.csv'))
+    for suite in ('adapter','phase1','core'):
+        run_node(f'tests/{suite}.test.mjs',f'node-{suite}.json')
+    with sync_playwright() as p:
+        browser=p.chromium.launch(**OPTIONS)
+        for i in range(1,16):
+            ctx=browser.new_context(viewport={'width':390,'height':844},**(
+                {'record_har_path':out/'F14.har'} if i==14 else {}))
+            events=[]
+            page=ctx.new_page()
+            page.set_default_timeout(5000)
+            page.on('request',lambda r:events.append({'url':r.url,'method':r.method}))
+            if i==11: ctx.route('**/*',block_external)
+            if i in [6,11,12]: ctx.tracing.start(screenshots=True,snapshots=True,sources=True)
+            error=None
+            try:
+                run(i)
+            except Exception as exc:
+                import traceback
+                error=traceback.format_exc()
+                (out/f'F{i}-error.txt').write_text(error)
+                try:snap(f'F{i}-error')
+                except Exception: pass
+            finally:
+                if i in [6,11]: ctx.tracing.stop(path=out/f'F{i}.zip')
+                ctx.close()
+            report(i,error is None,error or '')
+        browser.close()
+    sys.exit(int(not all(r['pass'] for r in results.values())))
+

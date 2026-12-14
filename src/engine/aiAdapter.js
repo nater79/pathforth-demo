@@ -22,7 +22,7 @@
 //      is rejected and the rules wording is kept. Facts are displayed from the data files, with source
 //      and as-of date, never from model text.
 //   5. Any error, timeout or malformed reply falls back to the rules plan.
-//   6. Only a minimized, coded profile is sent. The demo collects no free text and no identity.
+//   6. Only a minimized, coded profile is sent. The separate intake reader below has its own redaction and consent gate.
 // ============================================================================
 
 export const NoopAdapter = { name: "noop", enhance: async (input) => input.plan };
@@ -112,4 +112,16 @@ export function validateAgainstData(rulesPlan, aiPlan, data) {
     aiEnhanced: true
   });
   return { plan: plan, dropped: dropped };
+}
+
+// The intake path accepts closed codes only. Never publish proposed model prose.
+export function validateCodes(reply, allowed) {
+ const invalid = {codes:[], dropped:['Rejected non-canonical intake response']}
+ if(!reply||Object.keys(reply).length!==1||!Array.isArray(reply.codes)||reply.codes.length>8||
+    reply.codes.some(c=>typeof c!=='string'||!allowed.includes(c)||/\d/.test(c)))return invalid
+ return {codes:[...new Set(reply.codes)],dropped:[]}
+}
+export async function readCodes(endpoint,input,allowed,adapter=createHttpEndpointAdapter({endpoint,timeoutMs:8000})){
+ try{return validateCodes(await adapter.enhance(input),allowed)}
+ catch{return {codes:[],dropped:['Adapter unavailable']}}
 }
