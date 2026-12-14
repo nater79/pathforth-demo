@@ -164,3 +164,5 @@ details > summary { cursor: pointer; min-height: 44px; display: flex; align-item
 @media print { .horizon { border-width: 1px; } .checklist input { display: inline-block; } .history, .jump { display: none !important; } }
 
 .checklist label, .consent label { min-height: 44px; display: flex; align-items: center; }
+.checklist label { display: block; padding-top: .55rem; }
+.checklist label .muted { margin-left: .35rem; white-space: nowrap; }
