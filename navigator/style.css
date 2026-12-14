@@ -34,3 +34,28 @@ summary{font-weight:600;padding:12px 0}details{border-bottom:1px solid var(--lin
 }
 @media print{details>*{display:block!important}.planitem{break-inside:auto}#help{display:none}}
 @media screen{.planitem .complete{margin-bottom:12px}.dialog a{overflow-wrap:anywhere}.dialog::backdrop{background:#10243a99}.phase details button{margin:4px}.intro .land{pointer-events:none}.choice:has(input:focus-visible){outline:3px solid #904b00}.nav button:focus-visible,header a:focus-visible{outline:3px solid #904b00}}
+@media screen{
+#language{font-size:14px;min-height:40px;padding:7px 13px;margin-left:auto}
+#nav{max-width:100%;justify-content:center}.nav button{font-size:14px}
+#screen h2:focus,#phase-title:focus{outline:none}
+.field{margin-top:14px}
+#screen .choices{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}.choices .choice{font-size:15px;border-radius:20px;padding:10px 14px;min-height:46px;flex-grow:1}.choices .choice:has(input:checked){padding:10px 14px}.choice input{width:16px;height:16px}
+#screen legend{font-weight:600;margin:0}#screen .actions{margin-top:14px}
+#screen fieldset{min-width:0}select, input{font-size:16px}
+#screen .choice small{color:var(--muted)}.choice input[type=checkbox]{outline:0}
+#screen .field input,#screen .field select,#phase select{width:100%;text-overflow:ellipsis}
+#phase .actions{justify-content:flex-start}#phase h1{line-height:1.2;letter-spacing:-.035em}
+#foot{display:block}#foot button{font-size:14px;margin:2px}
+#foot p{max-width:830px}
+#screen .result-top{margin:0;padding:22px;border-radius:18px}#screen .result-top h3{font-size:22px;margin:6px 0}
+.match{border-top:1px solid var(--line);padding:18px 0}.match h4{margin:0;font-size:19px}
+.pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:7px;margin:12px 0}
+.pay div{padding:10px;background:#eef5ef;border-radius:12px;font-size:13px}.pay b,.pay small{display:block}.pay b{font-size:19px}.pay small{font-size:12px}
+#screen .complete{display:flex;align-items:start;gap:10px;padding:10px 0;font-size:15px}
+.complete input{flex:none;width:20px;height:20px}
+a{color:#125c42}footer button{color:white}#help{box-shadow:0 0 0 3px white,0 4px 12px #0a291433}
+@media(max-width:850px){#nav{width:100%}.toprow{padding-top:10px}#nav button{font-size:13px;flex:auto;padding-inline:6px}.intro:has(~ .layout #first){display:none}#seeker:has(#first){padding-top:16px}}
+@media(max-width:540px){#screen .choices{gap:6px}#screen .choice{font-size:14px}#nav button{min-height:38px}.intro{padding-top:16px}.brand svg{width:30px}.brand strong{font-size:22px}.toprow{gap:3px}#phase{margin-top:12px;padding:16px}.actions .right{flex:auto}}
+}
+@media print{.noprint,button,#help{display:none!important}.match,.record{break-inside:avoid}.pay div{margin:4px}.pay small{margin-left:5px}}
+[hidden]{display:none!important}

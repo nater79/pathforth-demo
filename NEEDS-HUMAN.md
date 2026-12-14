@@ -6,3 +6,17 @@ Confirm with provider. These pages did not load on 2026-12-14. Check or replace 
 - Confirm source data and reuse terms, access controls, partner stewardship and escalation procedures with Charlotte Works and CELC.
 - Confirm availability through late February 2027. This branch does not change the live site or configure monitoring.
 - Full browser QA needs a working checkout. No WCAG certification or delivery guarantee.
+
+## Browser retest
+The isolated browser could not reach external sites. Retest all sources in a regular browser. Checked dates reflect the separate source review.
+- https://cfas.mecknc.gov/services/child-care-services
+- https://www.charlottenc.gov/CATS/Fares-Passes
+- https://crisisassistance.org/programs/get-help/emergency-financial-assistance/
+- https://nc211.org/
+- https://cjs.mecknc.gov/Services/Re-Entry
+- https://www.cpcc.edu/academics/browse-programs/nurse-aide-patient-care-direct-care-support
+- https://www.cpcc.edu/academics/browse-programs/accelerated-career-training
+- https://www.charlotteworks.com/about/contact/
+- https://www.charlottenc.gov/City-Government/City-Jobs
+- https://careers.advocatehealth.org/
+- https://jobs.novanthealth.org/charlotte-region/jobs
