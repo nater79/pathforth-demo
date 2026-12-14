@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Mecklenburg County · Child Care Services",
+    "url": "https://cfas.mecknc.gov/services/child-care-services",
+    "category": "childcare",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "CATS",
+    "url": "https://www.charlottenc.gov/CATS/Fares-Passes",
+    "category": "transportation",
+    "checked": null
+  },
+  {
+    "name": "Crisis Assistance Ministry",
+    "url": "https://crisisassistance.org/programs/get-help/emergency-financial-assistance/",
+    "category": "housing",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "NC 211",
+    "url": "https://nc211.org/",
+    "category": "utility",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mecklenburg County · Re-Entry Services",
+    "url": "https://cjs.mecknc.gov/Services/Re-Entry",
+    "category": "reentry",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Central Piedmont · Nurse Aide",
+    "url": "https://www.cpcc.edu/academics/browse-programs/nurse-aide-patient-care-direct-care-support",
+    "category": "training",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Central Piedmont · Accelerated Career Training",
+    "url": "https://www.cpcc.edu/academics/browse-programs/accelerated-career-training",
+    "category": "training",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "NCWorks Career Center",
+    "url": "https://www.charlotteworks.com/about/contact/",
+    "category": "coaching",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "City of Charlotte",
+    "url": "https://www.charlottenc.gov/City-Government/City-Jobs",
+    "category": "jobs",
+    "checked": null
+  },
+  {
+    "name": "Advocate Health Careers",
+    "url": "https://careers.advocatehealth.org/",
+    "category": "jobs",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Novant Health",
+    "url": "https://jobs.novanthealth.org/charlotte-region/jobs",
+    "category": "jobs",
+    "checked": null
+  }
+]

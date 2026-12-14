@@ -1,6 +1,6 @@
 # Data sources (Pathforth demo)
 
-Everything shown in the app carries a source and an as-of date. Two kinds of data:
+Occupational figures are from the repository snapshot. They have not been independently audited.
 
 ## 1. Public data (labeled "Public data")
 
@@ -12,9 +12,9 @@ Everything shown in the app carries a source and an as-of date. Two kinds of dat
 
 Notes:
 - 36 occupations were chosen as a demo sample of entry and middle-skill jobs common in workforce programs. Selection is ours, not an official list.
-- Teaching Assistants (25-9045) have annual wages only in OEWS; the app shows hourly as "estimated from yearly" (annual / 2080).
+- Teaching Assistants (25-9045) have annual wages only in OEWS; the engine estimates hourly (annual / 2080).
 - Two occupations (EMTs 29-2042, Teaching Assistants 25-9045) returned no parsable O*NET skills, so none are shown.
-- Growth is national (BLS does not publish MSA projections). The app says "U.S. growth".
+- Growth is national (BLS does not publish MSA projections).
 
 ## 2. Pathforth demo rules (labeled "Pathforth demo rule")
 
@@ -22,13 +22,6 @@ Notes:
 - **Training path** wording is mapped from the BLS typical entry education and on-the-job training category (apprenticeship, postsecondary nondegree award, associate, bachelor's, or on-the-job).
 - "Ready now" means the person's stated education meets the BLS typical entry education.
 
-## 3. Synthetic data (labeled "Synthetic sample")
 
-- data/providers.json: all 19 providers, programs, eligibility rules, schedules and contacts are **made up**. Names start with "Sample". They are not real organizations or partners. Phone numbers use the reserved fictional range 555-0100 to 555-0199. Each record has source "Synthetic demo record", asOf 2026-12-14, and verifiedOn null until a staff user marks it verified in the Staff view (demo).
-- Counselor contact (555) 010-0199 and counselor@example.org are synthetic.
-- The only real numbers shown are 911 and the 988 Suicide & Crisis Lifeline, as public safety lines (not partners).
-
-## Rebuild
-
-    # download the two BLS files into _research/ (see URLs above), unzip oesm25ma.zip, then:
-    python3 scripts/build_data.py && python3 scripts/add_sources.py
+## Providers
+Public sources and review dates are in public.json. Null means unverified. Contact 704-566-2870 is listed by Charlotte Works. Emergency references https://www.911.gov/ https://988lifeline.org/ https://nc211.org/. The partner dataset providers.json is fictional. Its tags and schedules are examples only. No status updates on real records.
